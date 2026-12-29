@@ -1,8 +1,8 @@
-# Towershift Blitz • Tester Arena 2.11.1
+# Towershift Blitz • Tester Arena 2.11.2
 
-[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html), then open it in a current browser and enter your usual tester code. The browser tab should say **Tester Arena 2.11.1**.
+[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html), then open it in a current browser and enter your usual tester code. The browser tab should say **Tester Arena 2.11.2**.
 
-## New in 2.11.1
+## New in 2.11.2
 
 - **The Hush is much stronger.** Pick him in Heroes, in any Tower Blitz mode, solo or online.
 - **Grip.** Take hold of an island, a bridge or a rock, drag it through the fight and slam it down.
