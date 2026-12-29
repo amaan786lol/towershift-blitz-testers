@@ -1,14 +1,17 @@
-# Towershift Blitz • Tester Arena 2.6.1
+# Towershift Blitz • Tester Arena 2.9.3
 
-**[Play Tester Arena 2.6.1 in your browser](https://towershift-blitz-testers.adamaan112.chatgpt.site/?v=2.6.1)**
+[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html), then open it in a current browser and enter your usual tester code. The browser tab should say **Tester Arena 2.9.3**.
 
-Check for **PLAYTEST / V2.6.1** on the code screen. Enter your usual tester code, then choose **Play as The Hush** for a three-minute 4v4 against bots. You can also find that button in **Heroes**. Your usual hero stays selected for other modes.
+## New in 2.9.3
 
-**Animation sandbox** has 32 clips for Ali Zenith and The Hush, slow motion, 90-second practice matches and Paradox duels.
+- **Chants.** Tap a power for a fast cast, or hold it while The Hush speaks for a stronger one.
+- **His voice, bigger animations and cosmic steps.**
+- **Map editing.** Drag towers and trees, and add islands.
+- **Verified badges** for developers and testers.
 
 ## Play offline
 
-[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html) and open the saved file in a current browser. For the full game, use a browser with WebGL 2. The fallback supports the animation sandbox and 4v4. An old download will keep showing its original version. The regular app and website follow a separate release.
+Open the saved file in a current browser. For the full game, use a browser with WebGL 2. The fallback supports the animation sandbox and 4v4. An old download will keep showing its original version. The regular app and website follow a separate release.
 
 The tester profile includes 33 heroes, all skins, completed passes and 100,000 starting coins. Solo matches run offline. Online features require a connection.
 
