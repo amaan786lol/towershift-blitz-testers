@@ -1,13 +1,13 @@
-# Towershift Blitz • Tester Arena 2.9.3
+# Towershift Blitz • Tester Arena 2.10.0
 
-[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html), then open it in a current browser and enter your usual tester code. The browser tab should say **Tester Arena 2.9.3**.
+[Download the tester HTML](https://github.com/amaan786lol/towershift-blitz-testers/raw/refs/heads/main/index.html), then open it in a current browser and enter your usual tester code. The browser tab should say **Tester Arena 2.10.0**.
 
-## New in 2.9.3
+## New in 2.10.0
 
-- **Chants.** Tap a power for a fast cast, or hold it while The Hush speaks for a stronger one.
-- **His voice, bigger animations and cosmic steps.**
-- **Map editing.** Drag towers and trees, and add islands.
-- **Verified badges** for developers and testers.
+- **The Hush is a real hero.** Pick him in Heroes and play him in any Tower Blitz mode, solo or in online rooms. He hits harder, and every knockout speeds him up.
+- **Grip.** Take hold of an island, a bridge or a rock, drag it through the fight and slam it down.
+- **Space.** The whole arena floats in deep space, and the ground around him turns to glass.
+- **New animations, new font, cleaner fight screen.** The spoken voice is gone.
 
 ## Play offline
 
